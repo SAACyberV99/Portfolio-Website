@@ -1,5 +1,5 @@
 "use client";
-import { ArrowDown, Github, Linkedin, Instagram } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Bot } from "lucide-react";
 import { SOCIAL_LINKS } from "@/data";
 import { outlineButtonClass, primaryButtonClass } from "@/lib/styles";
 
@@ -7,7 +7,7 @@ export default function Hero() {
   const iconMap: Record<string, React.ReactNode> = {
     github: <Github size={16} />,
     linkedin: <Linkedin size={16} />,
-    instagram: <Instagram size={16} />,
+    Bot: <Bot size={16} />,
   };
 
   return (

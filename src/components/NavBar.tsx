@@ -1,12 +1,12 @@
 "use client";
 import { useState, useEffect } from "react";
-import { Github, Linkedin, Instagram } from "lucide-react";
+import { Github, Linkedin, Bot } from "lucide-react";
 import { SOCIAL_LINKS, NAV_ITEMS } from "@/data";
 
 const iconMap: Record<string, React.ReactNode> = {
   github: <Github size={14} />,
   linkedin: <Linkedin size={14} />,
-  instagram: <Instagram size={14} />,
+  Bot: <Bot size={14} />,
 };
 
 export default function NavBar() {
