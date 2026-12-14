@@ -19,7 +19,7 @@ export const PROJECTS: Project[] = [
         id: 1,
         title: "Amber - KIO Store Landing Page",
         description:
-        "Amber is a modern and elegant e-commerce landing page for KIO Store shops integrated with KIO own Backend, designed with a minimalist and fluid approach for selling oil products, or oil bottles",
+        "Amber is a modern and elegant E-Commerce landing page for KIO Store shops integrated with KIO own Backend, designed with a minimalist and fluid approach for selling oil products, or oil bottles",
         tags: ["Frontend", "Landing Page", "UI", "E-Commerce", "KIO"],
         year: "2026",
         link: "https://amber.mykio.shop/f/amber",
