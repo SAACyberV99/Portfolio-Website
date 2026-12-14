@@ -10,7 +10,8 @@ export const NAV_ITEMS: NavItem[] = [
 export const SOCIAL_LINKS: SocialLink[] = [
     { label: "GitHub", href: "https://github.com/SAACyberV99", icon: "github" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/saber-ahmed-amine-217055285/", icon: "linkedin" },
-    { label: "Discord", href: "https://discord.com/users/1146510232399392828", icon: "Bot" },
+    { label: "Instagram", href: "https://www.instagram.com/cyberv99/", icon: "instagram" },
+    { label: "Discord", href: "https://discord.com/users/1146510232399392828", icon: "discord" },
 ];
 
 export const PROJECTS: Project[] = [
