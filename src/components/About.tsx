@@ -34,8 +34,8 @@ export default function About() {
                 I&apos;m a fresh full-stack web developer with DevOps skills
                 based in Sidi Bel Abbes, Algeria. I hold a Master&apos;s in
                 Computer Science (Information Systems Engineering) from the
-                University of Mostaganem. Now i working at KIO company
-                which is based in Mostaganem as an internship.
+                University of Mostaganem. Now i'm working at <a href="https://kio.dz/en">KIO</a> - a company
+                based in Mostaganem as an internship.
               </p>
               <p>
                 I build applications end to end — React and Next.js on the

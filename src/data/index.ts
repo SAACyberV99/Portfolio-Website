@@ -18,7 +18,7 @@ export const PROJECTS: Project[] = [
         id: 1,
         title: "Amber - KIO Store Landing Page",
         description:
-        "Amber is a modern and elegant e-commerce landing page for KIO Store shops, designed with a minimalist and fluid approach. It showcases products through modular sections. It offers an immersive shopping experience with a streamlined checkout process, a focus on visuals, and a polished layout to reinforce the brand image.",
+        "Amber is a modern and elegant e-commerce landing page for KIO Store shops integrated with KIO own Backend, designed with a minimalist and fluid approach for selling oil products, or oil bottles",
         tags: ["Frontend", "Landing Page", "UI", "E-Commerce", "KIO"],
         year: "2026",
         link: "https://amber.mykio.shop/f/amber",
@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
         id: 2,
         title: "Orelia - KIO Store Landing Page",
         description:
-        "Orelia is a modern and sophisticated online store landing page dedicated to a brand of jewelry, bracelets, and accessories. Designed with a clean, minimalist layout, the site showcases the product through modular sections and carefully curated visuals. It offers a seamless and immersive shopping experience, with a streamlined checkout process and a strong emphasis on branding.",
+        "Orelia is a modern and sophisticated online store landing page integrated with KIO own Backend, and dedicated to a brand of jewelry, bracelets, and accessories. Designed with a clean, minimalist layout.",
         tags: ["Frontend", "Landing Page", "UI", "E-Commerce", "KIO"],
         year: "2026",
         link: "https://orelia.mykio.store/f/orelia/",
